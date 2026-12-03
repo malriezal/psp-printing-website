@@ -3,8 +3,10 @@
 @theme {
   --font-sans: 'Inter', sans-serif;
   --font-display: 'Space Grotesk', sans-serif;
+  --font-heading: 'Manrope', sans-serif;
   --color-brand: #e5252a;
   --color-ink: #303033;
+  --breakpoint-md: 50rem;
 }
 @keyframes rise {
   from { transform: translateY(18px); }
@@ -12,4 +14,8 @@
 }
 @keyframes drift {
   50% { transform: rotate(8deg) translateY(-8px); }
+}
+@keyframes enter {
+  from { transform: translateY(28px); }
+  to { transform: translateY(0); }
 }
