@@ -1,9 +1,30 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 @import 'tailwindcss';
+@font-face {
+  font-family: 'Matter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/Matter-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Matter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/Matter-SemiBold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Matter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/Matter-Bold.ttf') format('truetype');
+}
 @theme {
   --font-sans: 'Inter', sans-serif;
-  --font-display: 'Space Grotesk', sans-serif;
-  --font-heading: 'Manrope', sans-serif;
+  --font-display: 'Matter', 'Inter', sans-serif;
+  --font-heading: 'Matter', 'Inter', sans-serif;
   --color-brand: #e5252a;
   --color-ink: #303033;
   --breakpoint-md: 50rem;
